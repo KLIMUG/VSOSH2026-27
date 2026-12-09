@@ -5063,7 +5063,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 60.96) (xy 110.49 63.5)
+			(xy 110.49 60.96) (xy 110.49 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6571,16 +6571,6 @@
 			(type default)
 		)
 		(uuid "f9089127-43e8-4de2-985a-f217f6d08a30")
-	)
-	(wire
-		(pts
-			(xy 110.49 71.12) (xy 110.49 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa29b7eb-a1cf-47aa-8e0e-980945f38619")
 	)
 	(wire
 		(pts
@@ -11021,73 +11011,6 @@
 			(project "VSOSH"
 				(path "/6e5be308-5a2a-494c-8522-9c0450160c9e"
 					(reference "#PWR13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 110.49 67.31 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f5e60e8a-8ea1-47b2-915d-f8877162696f")
-		(property "Reference" "R4"
-			(at 116.84 67.31 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 114.3 67.31 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 108.712 67.31 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 110.49 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 110.49 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3c42a22a-c7cf-4111-8489-0378ce4bce2d")
-		)
-		(pin "2"
-			(uuid "95ab6b76-391e-445b-88de-037fcecf16cf")
-		)
-		(instances
-			(project "VSOSH"
-				(path "/6e5be308-5a2a-494c-8522-9c0450160c9e"
-					(reference "R4")
 					(unit 1)
 				)
 			)
