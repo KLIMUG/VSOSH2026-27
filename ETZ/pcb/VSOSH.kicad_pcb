@@ -115,9 +115,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "pcb_grb/")
 		)
 	)
 	(net 0 "")
@@ -19959,7 +19959,7 @@
 		)
 		(polygon
 			(pts
-				(xy 88.5 153.5) (xy 88 46) (xy 202 46) (xy 202 153)
+				(xy 88.5 153.5) (xy 88.5 46) (xy 198 46) (xy 198 153)
 			)
 		)
 		(filled_polygon
