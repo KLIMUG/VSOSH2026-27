@@ -12929,7 +12929,7 @@
 				)
 			)
 		)
-		(property "Value" "3кОм"
+		(property "Value" "15кОм"
 			(at 5.08 2.37 0)
 			(layer "F.Fab")
 			(uuid "97ee6c6e-57fd-4d33-9fa9-85cc2a098eff")
@@ -14023,7 +14023,7 @@
 				)
 			)
 		)
-		(property "Value" "2кОм"
+		(property "Value" "10кОм"
 			(at 5.08 2.37 0)
 			(layer "F.Fab")
 			(uuid "b51f0e9c-a097-4bf6-8577-4022484ee3a8")

@@ -7423,7 +7423,7 @@
 				)
 			)
 		)
-		(property "Value" "3кОм"
+		(property "Value" "15кОм"
 			(at 180.34 101.6 90)
 			(effects
 				(font
@@ -8479,7 +8479,7 @@
 				)
 			)
 		)
-		(property "Value" "2кОм"
+		(property "Value" "10кОм"
 			(at 180.34 93.726 90)
 			(effects
 				(font
