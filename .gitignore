@@ -1,9 +1,50 @@
-# Python
-python/venv/
+# Байткод и кэш Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Сборка и упаковка
+build/
+dist/
 *.egg-info/
+*.egg
+.installed.cfg
+*.manifest
+*.spec
+
+# Секреты и локальные конфиги
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Тесты, линтеры и типы
 .pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Логи и БД
+*.log
+*.sqlite3
+*.db
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
 
 # OS / editor
 .DS_Store
