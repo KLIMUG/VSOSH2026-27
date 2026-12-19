@@ -63,16 +63,31 @@ void move(int x, int y){
   bool dir_b = (x - y) / move_b;
   int err = move_a - move_b;
   for(int s = 0; s < move_a + move_b; s++){
-    
+    er2 = 2 * err;
+    if (er2 > -move_b and (er2 < move_a or move_a >= move_b)){
+      err = err - move_b;
+      digitalWrite(1, step_a);
+      delayMicroseconds(100);
+      digitalWrite(0, step_a);
+    }
+    else{
+      err = err + move_a
+      digitalWrite(1, step_b);
+      delayMicroseconds(100);
+      digitalWrite(0, step_b);
+    }
+    delayMicroseconds(100);
   }
 }
 
 void setup(){
   Serial.begin(921600);
   uint8_t output_pins[10] = {a_step, a_dir_pin, a_ms1, a_ms2, b_step, b_dir_pin, b_ms1, b_ms2, led_red, elmt};
-  uint8_t input_pins[8] = {a_diag, b_diag, limit_x1, limit_x2, limit_y1, limit_y2, port_a, sw_start};
+  uint8_t input_pins[3] = {a_diag, b_diag, port_a};
+  uint8_t input_pullup_pins[5] = {limit_x1, limit_x2, limit_y1, limit_y2, sw_start};
   for (int i: output_pins) pinMode(i, OUTPUT);
   for (int i: input_pins) pinMode(i, INPUT);
+  for (int i: input_pullup_pins) pinMode(i, INPUT_PULLUP);
   srv_z.attach(Z_srv_Z);
   srv_z.write(90);
 }
