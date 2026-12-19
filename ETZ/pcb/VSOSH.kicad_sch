@@ -7058,7 +7058,7 @@
 			)
 		)
 	)
-	(global_label "DIAG_B"
+	(global_label "DIAG_A"
 		(shape input)
 		(at 166.37 109.22 0)
 		(fields_autoplaced yes)
@@ -7070,7 +7070,7 @@
 		)
 		(uuid "c93c300a-0ff9-4803-96f3-60d0f008046f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.8262 109.22 0)
+			(at 175.6448 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7102,7 +7102,7 @@
 			)
 		)
 	)
-	(global_label "DIAG_B"
+	(global_label "DIAG_A"
 		(shape input)
 		(at 58.42 125.73 180)
 		(fields_autoplaced yes)
@@ -7114,7 +7114,7 @@
 		)
 		(uuid "f099c3b9-1fa7-4fb7-8d4c-68664e94974e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.9638 125.73 0)
+			(at 49.1452 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
